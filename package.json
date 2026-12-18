@@ -1,0 +1,13 @@
+{
+  "name": "bilibili-search-filter",
+  "version": "1.1.0",
+  "private": true,
+  "description": "B 站搜索结果过滤，支持按账号等级、UID 和促销条件过滤。",
+  "scripts": {
+    "test": "node --check src/filter.js && node tests/filter.test.cjs",
+    "build": "python3 scripts/build.py"
+  },
+  "devDependencies": {
+    "jsdom": "26.1.0"
+  }
+}

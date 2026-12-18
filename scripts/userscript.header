@@ -1,0 +1,13 @@
+// ==UserScript==
+// @name         B 站搜索过滤 · Lv2 与短促销
+// @namespace    local.bili.search.quiet
+// @version      1.1.0
+// @description  可隐藏 Lv3 及以下账号，支持调整等级上限、按 UID 和短促销规则过滤。仅本地隐藏，不执行站内拉黑。
+// @match        https://search.bilibili.com/*
+// @run-at       document-idle
+// @noframes
+// @grant        GM_getValue
+// @grant        GM_setValue
+// @grant        GM_addValueChangeListener
+// ==/UserScript==
+

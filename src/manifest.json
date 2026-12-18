@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "B 站搜索过滤 · Lv2 与短促销",
+  "description": "按 UP 主的账号等级、标题、时长和 UID 隐藏 B 站搜索结果。可撤销，只在浏览器中生效。",
+  "version": "1.1.0",
+  "permissions": ["storage"],
+  "content_scripts": [
+    {
+      "matches": ["https://search.bilibili.com/*"],
+      "js": ["filter.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
